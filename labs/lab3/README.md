@@ -90,7 +90,7 @@ We will start from a blank slate and build up the project's directory structure 
 The final structure is shown below.
 The files are obtained in various ways:
 
-- copied from [`files`](./files/) in this repository (🔵)
+- copied from [`files`](https://github.com/cse-chalmers-gu-python/chalmers-advanced-python/tree/main/labs/lab3/files) in this repository (🔵)
 - created automatically by Django (unmarked)
 - slightly modified from automatic files (🟡)
 - explained in detail but written by you (🟠)
@@ -370,7 +370,7 @@ $ mkdir tram/templates
 $ mkdir tram/templates/tram
 ```
 
-Copy the HTML template files from the [`files`](./files/) folder to the newly created `tram/templates/tram`, so that:
+Copy the HTML template files from the `files` folder to the newly created `tram/templates/tram`, so that:
 
 ```sh
 $ ls tram/templates/tram/
@@ -385,7 +385,7 @@ Also create the `images` subdirectory:
 $ mkdir tram/templates/tram/images
 ```
 
-and copy the tram network image [`tramlines_map.svg`](./files/tramlines_map.svg) into it.
+and copy the tram network image `tramlines_map.svg` into it.
 
 Note that images in this folder can be used in templates (e.g. `home.html`) but are _not_ served publicly by the web server; i.e. you _cannot_ access it via a web browser using something like `http://127.0.0.1:8000/images/tramlines_map.svg`.
 
@@ -415,7 +415,7 @@ So now we want to add some basic functionality that actually shows the shortest 
 The following things are needed:
 
 1. a "utility" function that actually calculates the shortest path (from Lab 2)
-2. an extended `find_route()` function in `tram/views.py` (to be copied from [`files/views.py`](./files/views.py))
+2. an extended `find_route()` function in `tram/views.py` (to be copied from `files/views.py`)
 3. a template that `show_route.html` shows the route that is found (already copied above)
 
 #### Add utility functions
@@ -427,7 +427,7 @@ $ mkdir tram/utils
 $ touch tram/utils/__init__.py
 ```
 
-Copy the following Python files from [`files`](./files/) into `tram/utils`:
+Copy the following Python files from `files` into `tram/utils`:
 
 - `graphs.py`, a mock-up, for the most part to be replaced by your Lab 2 version
 - `trams.py`, a mock-up, for the most part to be replaced by your Lab 2 version
@@ -436,7 +436,7 @@ Copy the following Python files from [`files`](./files/) into `tram/utils`:
 
 #### Update views
 
-Now that you have created the utility files, you can replace the simplified `tram/views.py` with the one given in [`files`](./files/views.py).
+Now that you have created the utility files, you can replace the simplified `tram/views.py` with the one given in `files`.
 
 Now you can visit `http://127.0.0.1:8000/route/`, submit a query and get a response (although this is just using a dummy implementation for now).
 
@@ -465,7 +465,7 @@ We expect three different colours to be used (see image at the top of this docum
 
 You can also use some other colours if you prefer.
 Other stops should be left white.
-The default implementation copied from [`files/tramviz.py`](./files/tramviz.py) is a mock-up, which always shows the same colours and the same route.
+The default implementation copied from `files/tramviz.py` is a mock-up, which always shows the same colours and the same route.
 
 You can of course also makes the HTML files look nicer if you have time!
 
