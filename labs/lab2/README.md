@@ -275,7 +275,7 @@ The internals of this class can be implemented using the dictionaries for lines,
 
 The public methods that we need are getters for:
 
-- the position of a stop
+- the position of a stop (a tuple of latitude and longitude)
 - the transition time between two subsequent stops
 - the geographical distance between any two stops (from Lab 1)
 - list the lines through a stop (just the line numbers, or whole objects)
