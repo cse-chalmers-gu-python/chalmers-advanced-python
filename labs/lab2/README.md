@@ -288,7 +288,7 @@ If you use the names suggested in the UML diagram, some things in Lab 3 will be 
 Notice that you need not store geographical distances between stops, because they can be computed from the positions of stops.
 For this, you can use the geographical distance function from Lab 1.
 
-Finally, the class should have a `extreme_positions()` method which should return the minimum and maximum latitude and longitude found among all stop positions.
+Finally, the class should have a `extreme_positions()` method which should return the minimum and maximum latitude and longitude found among all stop positions. This should be a tuple containing four values in this order: minimum latitude, minimum longitude, maximum latitude, maximum longitude.
 
 ### Reading a `TramNetwork`
 
