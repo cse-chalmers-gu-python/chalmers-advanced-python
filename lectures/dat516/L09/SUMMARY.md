@@ -1,4 +1,4 @@
-# L09 web
+# L09 Web
 
 1. Web is a collection of technologies
 2. HTTP

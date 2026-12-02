@@ -20,7 +20,7 @@ class Person(TypedDict):
 
 # Load data from file (JSON) into memory (Python object)
 import json
-with open('nobel.json') as file:
+with open("../nobel.json") as file:
     data: list[Person] = json.load(file)
 
 # The server request handler
