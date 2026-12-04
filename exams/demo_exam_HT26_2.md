@@ -136,7 +136,7 @@ d. an error is raised
 
 ### 1.6
 
-In Python we can add underscores to integer literals to help us separate the digits, such that `1_000 == 1000`. However the underscores cannot occur at the beginning or end of literal. Which regular expression below captures this pattern?
+In Python we can add underscores to integer literals to help us separate the digits, such that `1_000 == 1000`. However the underscores cannot occur at the beginning or end of the literal. Which regular expression below captures this pattern?
 
 a. `r"[\d_]*"`  
 b. `r"\d([\d_]*\d)?"`  
@@ -213,7 +213,7 @@ a. `NoneType`
 
 We have a matrix with integers, with type `list[list[int]]`.
 We want to find the largest value in the matrix.
-Which expression doe this?
+Which expression does this?
 
 a. `max([ t for w in matrix for t in w ])`  
 b. `max([ t for w in matrix for w in t ])`  
@@ -245,7 +245,7 @@ b. `dict[str,list[tuple[str,int]]]`
 
 ### 1.12
 
-What is printed by following code?
+What is printed by the following code?
 
 ```python
 import re
@@ -307,7 +307,7 @@ c. `tuple`
 
 ### 1.15
 
-What is printed to the console?
+What is printed by following code?
 
 ```python
 data = {"x": [1, 2, 3], "y": {3, 4, 3, 4}}
@@ -377,7 +377,7 @@ When should one use a set instead of a list?
 a. when order of elements is not important  
 b. when duplicates are not allowed  
 c. when speed of lookup is important  
-d. all the above
+d. all of the above
 
 <details markdown="1">
 <summary>Solution</summary>
@@ -391,7 +391,8 @@ d. all the above
 What is the value of `x` after this code is run?
 
 ```python
-def append(item, lst=[]): return lst.append(item)
+def append(item, lst=[]):
+    return lst.append(item)
 
 x = []
 append(1, x)

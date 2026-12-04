@@ -194,7 +194,7 @@ a. `[(0, 0), (0, 1), (1, 1)]`
 
 ### 1.8
 
-What is printed to the console?
+What is printed when running this code?
 
 ```python
 items = ["a", "b"]
@@ -320,7 +320,7 @@ a. `("ID", "204")`
 
 ### 1.14
 
-What is printed to the console?
+What is printed when running this code?
 
 ```python
 print(re.search(r"([A-Za-z]+)\s(\S+)\s(\w+)\s(\D+)", "Nobel Prize in Physics").groups())
@@ -340,7 +340,7 @@ c. `('Nobel', 'Prize', 'in', 'Physics')`
 
 ### 1.15
 
-What is printed to the console?
+What is printed when running this code?
 
 ```python
 data = {"x": [1, 2, 3], "y": [3, 4, 6, 8]}
@@ -419,7 +419,7 @@ b. `{'2020': 2, '2021': 1}`
 
 ### 1.18
 
-What is printed to the console?
+What is printed when running this code?
 
 ```python
 n_data = [n for n in mini_data]
@@ -440,7 +440,7 @@ b. `False True`
 
 ### 1.19
 
-What is printed to the console?
+What is printed when running this code?
 
 ```python
 print({record['country']: record['name'] for record in mini_data})
