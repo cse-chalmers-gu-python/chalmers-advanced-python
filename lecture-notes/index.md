@@ -4843,12 +4843,13 @@ In summary, here are the most common forms of type hints in Python:
 
 | Expression         | Explanation                                                                    |
 | ------------------ | ------------------------------------------------------------------------------ |
-| `x: T`             | Variable `x` has type `T`                                                      |
+| `x: T`             | `x` is of type `T`                                                             |
+| `x: T ❘ U`         | `x` is either of type `T` or type `U`                                          |
+| `x: list[T]`       | `x` is a list of items of type `T`                                             |
+| `x: dict[T, U]`    | `x` is a dictionary with keys of type `T` and values of type `U`               |
+| `x: tuple[T, U]`   | `x` is a tuple with first item of type `T` and second item of type `U`         |
+| `x: Iterator[T]`   | `x` is an iterator over items of type `T`                                      |
 | `def f(x: T) -> U` | Function `f` takes a parameter `x` of type `T` and returns a value of type `U` |
-| `T ❘ U`            | Either type `T` or type `U`                                                    |
-| `list[T]`          | A list of items of type `T`                                                    |
-| `dict[T, U]`       | A dictionary with keys of type `T` and values of type `U`                      |
-| `tuple[T, U]`      | A tuple with first item of type `T` and second item of type `U`                |
 | `type T = U`       | A type alias: type `T` is equal to type `U`                                    |
 
 ### 10.3. Static type checking for Python
