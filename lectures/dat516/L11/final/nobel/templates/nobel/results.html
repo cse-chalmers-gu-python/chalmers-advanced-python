@@ -1,0 +1,37 @@
+{% load static %}
+<html>
+    <head>
+        <link rel="stylesheet" href="{% static 'nobel/style.css' %}">
+    </head>
+    <body>
+        <h1>
+            <img
+            src="https://upload.wikimedia.org/wikipedia/en/e/ed/Nobel_Prize.png"
+            alt="Front side (obverse) of one of the Nobel Prize medals in Physiology or Medicine awarded in 1950 to researchers at the Mayo Clinic in Rochester, Minnesota."
+            style="height: 70px; vertical-align:middle;"
+            />
+            Nobel Server
+        </h1>
+
+        <h3>{{ results|length }} search results for "{{ q }}"</h3>
+
+        {% if results %}
+        <ol>
+            {% for res in results %}
+            <li>
+                {{ res.name }}
+                ({{ res.prize }}, {{ res.year }})
+            </li>
+            {% endfor %}
+            
+        </ol>
+        {% else %}
+        <p><em>No results</em></p>
+        {% endif %}
+
+        <a href="{% url 'nobel:index' %}">
+            ← Back
+        </a>
+
+    </body>
+<html>

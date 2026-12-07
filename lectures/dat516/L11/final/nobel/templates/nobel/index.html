@@ -1,0 +1,22 @@
+{% load static %}
+<html>
+    <head>
+        <link rel="stylesheet" href="{% static 'nobel/style.css' %}">
+    </head>
+    <body>
+        <h1>
+            <img
+            src="https://upload.wikimedia.org/wikipedia/en/e/ed/Nobel_Prize.png"
+            alt="Front side (obverse) of one of the Nobel Prize medals in Physiology or Medicine awarded in 1950 to researchers at the Mayo Clinic in Rochester, Minnesota."
+            style="height: 70px; vertical-align:middle;"
+            />
+            Nobel Server
+        </h1>
+
+        <form action="{% url 'nobel:search' %}" method="get">
+            {{ form }}
+            <input type="submit" value="Search" />
+        </form>
+
+    </body>
+<html>

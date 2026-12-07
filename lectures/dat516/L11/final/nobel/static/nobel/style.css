@@ -1,0 +1,17 @@
+body {
+    font-family: Matter;
+    margin: 3em;
+}
+form {
+    display: flex;
+    gap: 0.5em;
+}
+input {
+    padding: 0.5em;
+    border-radius: 5px;
+    border-width: 1px;
+}
+input[type=submit] {
+    background-color: #472DBE;
+    color: white;
+}
