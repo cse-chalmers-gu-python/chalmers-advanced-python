@@ -34,12 +34,12 @@ Examples of things you should comment on:
 ## Submission
 
 1. Upload your video to [Chalmers Play](https://play.chalmers.se/).
-1. Send us a link to the video in the Canvas Assignment for **Lab 3 Peer review**, as a comment.
+1. Send us a link to the video in the Canvas assignment for **Lab 3 Peer review**, as a comment.
 1. Remember that submitting your source code via GitLab is still required.
 1. The **deadline** for submitting the video is the same as for lab 3 itself.
 
-## Examination
+## Other
 
 - **This video assignment is individual**. If multiple members of the same group cannot attend the peer review session, they must individually contact their examiner explaining why, and each submit their own video.
 - We may ask you follow-up questions as comments in Canvas, which you will need to answer adequately in order to pass this assignment.
-- Even if your application is not complete (or not working), you must still submit a video and present the work that you have done.
+- Even if your web application is not complete (or not working), you must still submit a video and present the work that you have done.
