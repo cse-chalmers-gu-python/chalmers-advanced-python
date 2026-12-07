@@ -36,6 +36,7 @@ Examples of things you should comment on:
 1. Upload your video to [Chalmers Play](https://play.chalmers.se/).
 1. Send us a link to the video in the Canvas Assignment for **Lab 3 Peer review**, as a comment.
 1. Remember that submitting your source code via GitLab is still required.
+1. The **deadline** for submitting the video is the same as for lab 3 itself.
 
 ## Examination
 
