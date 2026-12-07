@@ -1,4 +1,4 @@
-# Peer-review guidelines for Lab 3
+# Peer review guidelines for Lab 3
 
 ## Overview
 
