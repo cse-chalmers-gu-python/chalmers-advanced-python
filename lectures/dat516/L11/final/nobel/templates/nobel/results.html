@@ -1,4 +1,5 @@
 {% load static %}
+<!doctype html>
 <html>
     <head>
         <link rel="stylesheet" href="{% static 'nobel/style.css' %}">
@@ -13,7 +14,7 @@
             Nobel Server
         </h1>
 
-        <h3>{{ results|length }} search results for "{{ q }}"</h3>
+        <h3>{{ results|length }} search results for "{{ original_query }}"</h3>
 
         {% if results %}
         <ol>
@@ -23,7 +24,6 @@
                 ({{ res.prize }}, {{ res.year }})
             </li>
             {% endfor %}
-            
         </ol>
         {% else %}
         <p><em>No results</em></p>
@@ -34,4 +34,4 @@
         </a>
 
     </body>
-<html>
+</html>

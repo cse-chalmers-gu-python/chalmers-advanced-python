@@ -22,5 +22,5 @@ def search(request):
     return render(
         request,
         "nobel/results.html",
-        {"results": results, "q": q}
+        {"results": results, "original_query": q} 
     )

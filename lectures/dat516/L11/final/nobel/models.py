@@ -10,7 +10,7 @@ class PersonRepository:
 
     @classmethod
     def _load(cls) -> list["Person"]:
-        with cls.FILE.open() as f:
+        with cls.FILE.open(encoding="utf-8") as f:
             data = json.load(f)
 
         return [Person(**item) for item in data]
