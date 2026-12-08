@@ -389,12 +389,6 @@
 <circle class="stop" data-stop="Kapellplatsen" cx="362.81" cy="658.46" r="2.13" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
 <circle class="stop" data-stop="Kapellplatsen" cx="368.46" cy="658.46" r="2.13" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
 </g>
-<g class="stop" data-stop="Lana">
-<path d="M475.71 775.2L481.36 775.2" stroke="#231f20" stroke-width="2.8" fill="none"/>
-<path d="M475.71 775.2L481.36 775.2" stroke="#ffffff" stroke-width="0.8" fill="none"/>
-<circle class="stop" data-stop="Lana" cx="475.71" cy="775.2" r="2.13" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
-<circle class="stop" data-stop="Lana" cx="481.36" cy="775.2" r="2.13" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
-</g>
 <g class="stop" data-stop="Varbergsgatan">
 <path d="M475.71 746.64L481.36 746.64" stroke="#231f20" stroke-width="2.8" fill="none"/>
 <path d="M475.71 746.64L481.36 746.64" stroke="#ffffff" stroke-width="0.8" fill="none"/>
@@ -765,7 +759,6 @@
 <circle class="stop" data-stop="Sankt Sigfrids Plan" cx="577.24" cy="613.24" r="2.13" fill="#ffffff" stroke="#ef3d42" stroke-width="1"/>
 <circle class="stop" data-stop="Doktor Fries Torg" cx="368.58" cy="754.4" r="2.13" fill="#ffffff" stroke="#c8df8e" stroke-width="1"/>
 <circle class="stop" data-stop="Fjällgatan" cx="182.29" cy="737.43" r="2.13" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
-<circle class="stop" data-stop="Ekedal" cx="182.26" cy="765.21" r="2.13" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
 <circle class="stop" data-stop="Majvallen" cx="182.28" cy="751.28" r="2.13" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
 <circle class="stop" data-stop="Hagen" cx="145.1" cy="856.26" r="2.13" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
 <circle class="stop" data-stop="Hinsholmen" cx="145.1" cy="904.34" r="2.13" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
@@ -954,11 +947,9 @@
 <text x="700.77" y="764.31" font-size="6.58" font-weight="300" fill="#231f20" textLength="69.46" lengthAdjust="spacingAndGlyphs">Länsmansgården – Kortedala</text>
 <text x="149.95" y="766.7" font-size="6" font-weight="300" fill="#231f20" textLength="14.66" lengthAdjust="spacingAndGlyphs">Maria-</text>
 <text x="152.62" y="772.7" font-size="6" font-weight="300" fill="#231f20" textLength="9.32" lengthAdjust="spacingAndGlyphs">plan</text>
-<text x="188.27" y="767.25" font-size="6" font-weight="300" fill="#231f20" textLength="14.32" lengthAdjust="spacingAndGlyphs">Ekedal</text>
 <text x="248.85" y="775.85" font-size="6" font-weight="300" fill="#231f20" textLength="21.32" lengthAdjust="spacingAndGlyphs">Botaniska</text>
 <text x="248.85" y="781.85" font-size="6" font-weight="300" fill="#231f20" textLength="24.65" lengthAdjust="spacingAndGlyphs">Trädgården</text>
 <text x="687.34" y="778.24" font-size="7.82" font-weight="bold" fill="#ffffff" textLength="3.66" lengthAdjust="spacingAndGlyphs">7</text>
-<text x="485.56" y="777.32" font-size="6" font-weight="300" fill="#231f20" textLength="10.33" lengthAdjust="spacingAndGlyphs">Lana</text>
 <text x="700.77" y="778.24" font-size="6.58" font-weight="300" fill="#231f20" textLength="48.98" lengthAdjust="spacingAndGlyphs">Tynnered – Bergsjön</text>
 <text x="374.78" y="784.58" font-size="6" font-weight="300" fill="#231f20" textLength="36.33" lengthAdjust="spacingAndGlyphs">Dr. Sydows Gata</text>
 <text x="194.79" y="787.34" font-size="6" font-weight="300" fill="#231f20" textLength="27.32" lengthAdjust="spacingAndGlyphs">Klintens Väg</text>
