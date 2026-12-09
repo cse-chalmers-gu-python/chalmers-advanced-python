@@ -1,10 +1,10 @@
 # L11 Django web framework
 
 1. Lab 3
-1. Django Concepts
+2. Django Concepts
     1. app
-    1. Model
-    1. View
-    1. Template
-    1. Form
-1. Nobel Server in Django
+    2. Model
+    3. View
+    4. Template
+    5. Form
+3. Nobel Server in Django
