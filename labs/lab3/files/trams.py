@@ -7,18 +7,12 @@ from .graphs import WeightedGraph
 from django.conf import settings
 
 
-# path changed from Lab 2 version
 # TODO: copy your json file from Lab 1 here
 TRAM_FILE = os.path.join(settings.BASE_DIR, 'static/tramnetwork.json')
 
 
-# TODO: use your Lab 2 class definition, but add one method
-# class TramNetwork(WeightedGraph):    
-    # def extreme_positions(self):
-        # stops = self._stopdict.values()
-        # minlat = min([s._position[0] for s in stops])
-        # etc
-        # return minlat, minlon, maxlat, maxlon
+# TODO: use your Lab 2 class definition
+# class TramNetwork(WeightedGraph): ...
 
 
 def readTramNetwork():
