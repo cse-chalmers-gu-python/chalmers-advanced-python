@@ -36,6 +36,8 @@ Each group must sign up for a single 2 hour session.
 
 **[Click here to book your session](https://sessionator.lovable.app/book/63be33cc-b516-45e3-9804-3621ccc2c687)**
 
+You can also view a [summary of all booked sessions](https://sessionator.lovable.app/summary/63be33cc-b516-45e3-9804-3621ccc2c687).
+
 ## Examination
 
 - **All group members must be physically present** for the entire session that they registered for.
