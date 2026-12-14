@@ -5170,8 +5170,6 @@ True
 
 However, **you should not rely on `is` to compare numbers or strings**. Whether two equal values refer to the same object can depend on implementation details and how the objects were created.
 
-**To summarise**: If you want to compare values, use `==`. Use `is` only when you specifically want to test object identity.
-
 ## A. Appendix: Git version control system
 
 * When we save a file on our computer, the previous version of it is overwritten and basically lost forever.
