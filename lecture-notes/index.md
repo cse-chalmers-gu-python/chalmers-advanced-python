@@ -4912,7 +4912,7 @@ To summarise this chapter:
 
 ## 11. The rest of Python
 
-This chapter gives an overview of Python constructs that we have not yet seen but that will be needed to understand arbitrary Python code. The corresponding lecture will probably focus on just a few of them, whereas this chapter gives a more superficial overview of them all.
+This chapter gives an overview of Python constructs that we have not yet seen but that will be needed to understand arbitrary Python code.
 
 The following additional grammar rules complete the listing in Section 2.3:
 
@@ -5075,6 +5075,100 @@ asyncio.run(main())
 ```
 
 For more details, see the [asyncio module](https://docs.python.org/3/library/asyncio.html).
+
+### 11.5. The `is` operator
+
+Python has two operators for comparing objects: `==` and `is`. Although they look similar, they answer different questions:
+
+* `==` (equality): Do two objects have the same value?
+* `is` (identity): Are two objects actually the same object?
+
+Consider the following example:
+
+```python
+>>> a = [1, 2, 3]
+>>> b = [1, 2, 3]
+>>> c = a
+
+>>> a == b
+True
+>>> a is b
+False
+
+>>> a == c
+# True
+>>> a is c
+# True
+```
+
+Here, `a` and `b` refer to two different lists that happen to contain the same elements. Therefore, `a == b` is `True`, but `a is b` is `False`, becuase they are two separate list objects in the computer's memory.
+
+On the other hand, `c = a` does _not_ create a new list. It makes `c` refer to the same list as `a`. Therefore, both `a == c` and `a is c` are `True`.
+
+We can demonstrate this by modifying the list:
+
+```python
+>>> c.append(4)
+>>> a
+[1, 2, 3, 4]
+>>> b
+[1, 2, 3]
+```
+
+Since `a` and `c` refer to the same object, modifying the list through either variable affects what we see through the other variable. However since `b` is a completely separate object in memory, it is not affected.
+
+#### When should we use `is`?
+
+In most cases, when comparing values, we should use `==` rather than `is`.
+The most common use of `is` is to check whether a variable contains `None`:
+
+```python
+def greet(name: str | None):
+    if name is None:
+        print("Hello, stranger!")
+    else:
+        print(f"Hello, {name}!")
+```
+
+We use `is None` rather than `== None` because we want to check whether the value is exactly the special object `None`, not whether another object considers itself equal to `None`.
+Although the truth is that `== None` generally gives us the same result, which is what makes this a little confusing.
+
+Python also has the operator `is not`, which checks whether two objects are different objects:
+
+```python
+if name is not None:
+    print(name.upper())
+```
+
+#### Equality is determined by `__eq__`
+
+How is it decided if two objects are equal or not? The answer is clear: the `__eq__` method of the first object is called:
+
+```python
+>>> a = [1, 2, 3]
+>>> b = [1, 2, 3]
+>>> a.__eq__(b) # same as a == b
+True
+```
+
+Note that technically there is no guarantee that `a == b` is the same as `b == a`: this depends entirely on how the `__eq__` methods of `a` and `b` respectively are implemented.
+`is` on the other hand is not linked to any dunder method, meaning that a custom object cannot override how it is implemented.
+
+#### A warning about immutable objects
+
+When working with immutable objects such as integers and strings, Python may reuse existing objects as an optimization.
+For example:
+
+```python
+>>> a = 10
+>>> b = 10
+>>> a is b
+True
+```
+
+However, **you should not rely on `is` to compare numbers or strings**. Whether two equal values refer to the same object can depend on implementation details and how the objects were created.
+
+**To summarise**: If you want to compare values, use `==`. Use `is` only when you specifically want to test object identity.
 
 ## A. Appendix: Git version control system
 
