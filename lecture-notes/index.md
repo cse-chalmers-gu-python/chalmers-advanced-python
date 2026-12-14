@@ -5131,7 +5131,7 @@ def greet(name: str | None):
 ```
 
 We use `is None` rather than `== None` because we want to check whether the value is exactly the special object `None`, not whether another object considers itself equal to `None`.
-Although the truth is that `== None` generally gives us the same result, which is what makes this a little confusing.
+Although the truth is that `== None` generally gives us the same result, which is what makes things a little confusing.
 
 Python also has the operator `is not`, which checks whether two objects are different objects:
 
@@ -5142,12 +5142,14 @@ if name is not None:
 
 #### Equality is determined by `__eq__`
 
-How is it decided if two objects are equal or not? The answer is clear: the `__eq__` method of the first object is called:
+How is it decided if two objects are equal or not? The answer is that the `__eq__` method of the first object is called:
 
 ```python
 >>> a = [1, 2, 3]
 >>> b = [1, 2, 3]
 >>> a.__eq__(b) # same as a == b
+True
+>>> b.__eq__(a) # same as b == a
 True
 ```
 
