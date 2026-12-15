@@ -608,7 +608,7 @@ def test_edges_not_directed(x, y):
     G.add_edge(y, x)
     assert len(G.get_edges()) == 1
 
-test_ignore_duplicate_edges()
+test_edges_not_directed()
 ```
 
 Explanation: for any two vertices x and y, adding edge x-y and then edge y-x only results in one edge.  
