@@ -751,7 +751,7 @@ You can re-use your `body` variable from above.
 <summary>Solution</summary>
 
 ```python
-doc = Doc()
+doc = Document()
 doc.preamble = "<!doctype html>"
 doc.root = Elem("html", [body])
 ```
